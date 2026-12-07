@@ -1,0 +1,4 @@
+transformers>=4.48,<5
+safetensors>=0.4.5,<1
+torch>=2.6,<3
+sentencepiece>=0.2,<1

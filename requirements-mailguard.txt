@@ -1,0 +1,6 @@
+# Optional static security engine; original supplied minimums.
+pyyaml>=6
+yara-x>=1.22.0
+oletools>=0.60.2
+lief>=1.0.0
+capstone>=5.0.9

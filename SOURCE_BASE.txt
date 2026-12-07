@@ -1,0 +1,2 @@
+Base: MailSense_v0.9_Multilingual_Intelligence.zip
+SHA256: 93ea4b7660af1ee4d6bfc71070124a6da911ac66019b19fdda10dc1c67e75d55
