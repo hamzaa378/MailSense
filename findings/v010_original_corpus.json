@@ -1,0 +1,96 @@
+{
+  "partitions": {
+    "train": 10000,
+    "stack": 4999,
+    "calibration": 4999,
+    "policy": 4999,
+    "test": 4999
+  },
+  "group_counts": {
+    "train": 9315,
+    "stack": 4677,
+    "calibration": 4724,
+    "policy": 4733,
+    "test": 4731
+  },
+  "selected": {
+    "name": "stack",
+    "calibration": "sigmoid",
+    "gate": {
+      "threshold": 0.938640186397371,
+      "feasible_nonzero": true,
+      "bound_constrained": true,
+      "target_fpr": 0.005,
+      "target_ham_fpr": 0.0025
+    },
+    "policy": {
+      "threshold": 0.938640186397371,
+      "negatives": 3333,
+      "positives": 1666,
+      "false_positives": 9,
+      "true_positives": 1517,
+      "fpr": 0.0027002700270027003,
+      "fpr_upper_95": 0.004707296668022859,
+      "recall": 0.9105642256902761,
+      "precision": 0.9941022280471822,
+      "ham_fpr": 0.0,
+      "spam_fpr": 0.005402160864345739,
+      "ham_fpr_upper_95": 0.0017954661668155307,
+      "brier": 0.011668131981560316,
+      "roc_auc": 0.9982551076236076,
+      "pr_auc": 0.996522175562079,
+      "confusion": [
+        [
+          3324,
+          9
+        ],
+        [
+          149,
+          1517
+        ]
+      ]
+    },
+    "test": {
+      "threshold": 0.938640186397371,
+      "negatives": 3332,
+      "positives": 1667,
+      "false_positives": 11,
+      "true_positives": 1490,
+      "fpr": 0.0033013205282112846,
+      "fpr_upper_95": 0.005458529764062051,
+      "recall": 0.8938212357528494,
+      "precision": 0.9926715522984677,
+      "ham_fpr": 0.0,
+      "spam_fpr": 0.006602641056422569,
+      "ham_fpr_upper_95": 0.0017965429089430217,
+      "brier": 0.013132166623453134,
+      "roc_auc": 0.9980478694177131,
+      "pr_auc": 0.9961831604399991,
+      "confusion": [
+        [
+          3321,
+          11
+        ],
+        [
+          177,
+          1490
+        ]
+      ]
+    },
+    "empirical_policy_only": {
+      "threshold": 0.8490824586404021,
+      "negatives": 3333,
+      "positives": 1666,
+      "false_positives": 16,
+      "true_positives": 1573,
+      "fpr": 0.004800480048004801,
+      "fpr_upper_95": 0.007282002114677365,
+      "recall": 0.9441776710684273,
+      "precision": 0.9899307740717432,
+      "ham_fpr": 0.0,
+      "spam_fpr": 0.009603841536614645
+    }
+  },
+  "corpus_gate_pass": false,
+  "deployment": "ADVISORY ONLY; no production approval even if corpus gate passes"
+}

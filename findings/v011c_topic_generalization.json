@@ -1,0 +1,397 @@
+{
+  "previous_frozen_evaluation": {
+    "topic": {
+      "selected": "hybrid_lr",
+      "labels": [
+        "Customer support",
+        "Events and invitations",
+        "Finance",
+        "Job and career",
+        "Newsletter",
+        "Personal",
+        "Promotions",
+        "Travel",
+        "Work"
+      ],
+      "unsupported": [
+        "Academic",
+        "Account onboarding",
+        "Content and discussions",
+        "Greetings",
+        "Other",
+        "Security",
+        "Shopping"
+      ],
+      "partitions": {
+        "train": 1843,
+        "stack": 919,
+        "calibration": 923,
+        "policy": 901,
+        "test": 922
+      },
+      "test": {
+        "macro_f1": 0.8627466085676054,
+        "micro_f1": 0.9078889378580872,
+        "exact_match": 0.8557483731019523,
+        "suggestion_coverage": 0.9859002169197397,
+        "strict_coverage": 0.0,
+        "strict_label_precision": null,
+        "per_label": {
+          "Customer support": {
+            "support": 133,
+            "f1": 0.8951048951048951,
+            "precision": 0.8366013071895425,
+            "recall": 0.9624060150375939,
+            "brier": 0.01954036259039204,
+            "roc_auc": 0.9909374195946139,
+            "average_precision": 0.9616464498057424,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Events and invitations": {
+            "support": 262,
+            "f1": 0.9429097605893186,
+            "precision": 0.9110320284697508,
+            "recall": 0.9770992366412213,
+            "brier": 0.027715779204316723,
+            "roc_auc": 0.9910363173721952,
+            "average_precision": 0.9733170571954948,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Finance": {
+            "support": 185,
+            "f1": 0.9468085106382979,
+            "precision": 0.9319371727748691,
+            "recall": 0.9621621621621622,
+            "brier": 0.014047586314089441,
+            "roc_auc": 0.997858373977777,
+            "average_precision": 0.9917944591933375,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Job and career": {
+            "support": 22,
+            "f1": 0.8888888888888888,
+            "precision": 0.8695652173913043,
+            "recall": 0.9090909090909091,
+            "brier": 0.0036792558247048033,
+            "roc_auc": 0.9724242424242424,
+            "average_precision": 0.9183103856201632,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Newsletter": {
+            "support": 34,
+            "f1": 0.6153846153846154,
+            "precision": 0.6451612903225806,
+            "recall": 0.5882352941176471,
+            "brier": 0.021499703267370166,
+            "roc_auc": 0.9696277159512453,
+            "average_precision": 0.6258195423565946,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Personal": {
+            "support": 173,
+            "f1": 0.8710601719197708,
+            "precision": 0.8636363636363636,
+            "recall": 0.8786127167630058,
+            "brier": 0.029278354472794522,
+            "roc_auc": 0.9886476766710142,
+            "average_precision": 0.9654651909959031,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Promotions": {
+            "support": 19,
+            "f1": 0.7428571428571429,
+            "precision": 0.8125,
+            "recall": 0.6842105263157895,
+            "brier": 0.008506219410954209,
+            "roc_auc": 0.9971440228478172,
+            "average_precision": 0.8874149715551871,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Travel": {
+            "support": 109,
+            "f1": 0.9622641509433962,
+            "precision": 0.9902912621359223,
+            "recall": 0.9357798165137615,
+            "brier": 0.005375775837901446,
+            "roc_auc": 0.9977430966970221,
+            "average_precision": 0.989553652734436,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "Work": {
+            "support": 161,
+            "f1": 0.8994413407821229,
+            "precision": 0.817258883248731,
+            "recall": 1.0,
+            "brier": 0.032513169548009105,
+            "roc_auc": 0.98452510181928,
+            "average_precision": 0.893873995519038,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          }
+        }
+      },
+      "enron_external": {
+        "evaluated": 693,
+        "label_counts": {
+          "Work": 615,
+          "Personal": 22,
+          "Job and career": 56
+        },
+        "top1_accuracy": 0.030303030303030304,
+        "top1_report": {
+          "Customer support": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Events and invitations": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Finance": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Job and career": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 56.0
+          },
+          "Personal": {
+            "precision": 0.07368421052631578,
+            "recall": 0.9545454545454546,
+            "f1-score": 0.13680781758957655,
+            "support": 22.0
+          },
+          "Travel": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Work": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 615.0
+          },
+          "accuracy": 0.030303030303030304,
+          "macro avg": {
+            "precision": 0.010526315789473684,
+            "recall": 0.13636363636363638,
+            "f1-score": 0.01954397394136808,
+            "support": 693.0
+          },
+          "weighted avg": {
+            "precision": 0.0023391812865497076,
+            "recall": 0.030303030303030304,
+            "f1-score": 0.004343105320304018,
+            "support": 693.0
+          }
+        },
+        "suggestion_coverage": 0.21212121212121213,
+        "annotated_label_recall": 0.020202020202020204,
+        "strict_coverage": 0.0,
+        "strict_agreement_with_observed_label": null,
+        "note": "Historical Enron coarse single-label mapping only; extra predicted topics may be unannotated. Not modern Gmail validation. No external tuning."
+      }
+    },
+    "importance": {
+      "selected": "tfidf_svm",
+      "labels": [
+        "High",
+        "Normal"
+      ],
+      "unsupported": [
+        "Important",
+        "Low / informational"
+      ],
+      "partitions": {
+        "train": 1302,
+        "stack": 650,
+        "calibration": 651,
+        "policy": 650,
+        "test": 650
+      },
+      "test": {
+        "macro_f1": 0.9884028426625895,
+        "micro_f1": 0.9900076863950807,
+        "exact_match": 0.9892307692307692,
+        "suggestion_coverage": 1.0,
+        "strict_coverage": 0.9784615384615385,
+        "strict_label_precision": 0.9889937106918238,
+        "per_label": {
+          "High": {
+            "support": 455,
+            "f1": 0.9923497267759562,
+            "precision": 0.9869565217391304,
+            "recall": 0.9978021978021978,
+            "brier": 0.0059643483647693766,
+            "roc_auc": 0.9998083967314737,
+            "average_precision": 0.9999177982246843,
+            "strict_accepted": 462,
+            "strict_errors": 7,
+            "strict_precision": 0.9848484848484849,
+            "strict_error_upper_95": 0.028269957561819284
+          },
+          "Normal": {
+            "support": 195,
+            "f1": 0.9844559585492227,
+            "precision": 0.9947643979057592,
+            "recall": 0.9743589743589743,
+            "brier": 0.005964355452092395,
+            "roc_auc": 0.9998083967314736,
+            "average_precision": 0.9995672714787787,
+            "strict_accepted": 174,
+            "strict_errors": 0,
+            "strict_precision": 1.0,
+            "strict_error_upper_95": 0.01706948906935419
+          }
+        }
+      }
+    },
+    "action": {
+      "selected": "tfidf_svm",
+      "labels": [
+        "flag",
+        "forward",
+        "ignore",
+        "reply"
+      ],
+      "unsupported": [
+        "archive",
+        "mark_read"
+      ],
+      "partitions": {
+        "train": 1302,
+        "stack": 650,
+        "calibration": 651,
+        "policy": 650,
+        "test": 650
+      },
+      "test": {
+        "macro_f1": 0.9164256174493037,
+        "micro_f1": 0.8993808049535603,
+        "exact_match": 0.8507692307692307,
+        "suggestion_coverage": 0.9446153846153846,
+        "strict_coverage": 0.0,
+        "strict_label_precision": null,
+        "per_label": {
+          "flag": {
+            "support": 192,
+            "f1": 0.8328767123287671,
+            "precision": 0.8786127167630058,
+            "recall": 0.7916666666666666,
+            "brier": 0.06679473462078155,
+            "roc_auc": 0.9663277838427947,
+            "average_precision": 0.9229472701343858,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "forward": {
+            "support": 155,
+            "f1": 0.9517684887459807,
+            "precision": 0.9487179487179487,
+            "recall": 0.9548387096774194,
+            "brier": 0.016713926285612746,
+            "roc_auc": 0.9941479309221244,
+            "average_precision": 0.9892474119877306,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "ignore": {
+            "support": 81,
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "brier": 0.00033606963406336235,
+            "roc_auc": 1.0,
+            "average_precision": 1.0,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          },
+          "reply": {
+            "support": 222,
+            "f1": 0.8810572687224669,
+            "precision": 0.8620689655172413,
+            "recall": 0.9009009009009009,
+            "brier": 0.06707569286100085,
+            "roc_auc": 0.9688684011113917,
+            "average_precision": 0.9479989042677935,
+            "strict_accepted": 0,
+            "strict_errors": 0,
+            "strict_precision": null,
+            "strict_error_upper_95": 1.0
+          }
+        }
+      }
+    }
+  },
+  "challenge": {
+    "examples": 32,
+    "language_counts": {
+      "en": 16,
+      "hi": 7,
+      "es": 9
+    },
+    "results": {
+      "old_correct": 19,
+      "centroid_correct": 28,
+      "centroid_abstained_fixed_margin": 16
+    },
+    "by_language": {
+      "en": {
+        "old_correct": 10,
+        "centroid_correct": 13
+      },
+      "hi": {
+        "old_correct": 5,
+        "centroid_correct": 6
+      },
+      "es": {
+        "old_correct": 4,
+        "centroid_correct": 9
+      }
+    },
+    "note": "Authored diagnostic examples; not an independent dataset, not used to select thresholds."
+  },
+  "production_ready": false
+}

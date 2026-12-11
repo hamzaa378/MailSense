@@ -40,7 +40,7 @@ def demo():
 def dashboard():
     import tkinter as tk
     from tkinter import ttk,messagebox
-    db=connect(); root=tk.Tk(); root.title('MailSense v0.10 | Gmail research'); root.geometry('1250x780'); root.minsize(800,550)
+    db=connect(); root=tk.Tk(); root.title('MailSense v0.11a | Gmail research'); root.geometry('1250x780'); root.minsize(800,550)
     from inbox_filters import matches
     bar=ttk.Frame(root,padding=10); bar.pack(fill='x'); ttk.Label(bar,text='MailSense — read-only inbox',font=('Segoe UI',16,'bold')).pack(side='left')
     search=tk.StringVar(); ttk.Entry(bar,textvariable=search,width=34).pack(side='right',padx=8); ttk.Label(bar,text='Search:').pack(side='right')

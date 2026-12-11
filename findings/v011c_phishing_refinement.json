@@ -1,0 +1,473 @@
+{
+  "selected": "frozen_v10",
+  "mined_training_rows": {
+    "0": 666,
+    "1": 666,
+    "2": 666
+  },
+  "policy_candidates": {
+    "0.25:sigmoid": {
+      "gate": {
+        "threshold": 0.9445733338515319,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9445733338515319,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1515,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.9093637454981993,
+        "precision": 0.9940944881889764,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011551045556178457,
+        "roc_auc": 0.998614387249049,
+        "pr_auc": 0.9970449323233453,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            151,
+            1515
+          ]
+        ],
+        "accuracy": 0.967993598719744,
+        "f1": 0.9498432601880877,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "0.25:isotonic": {
+      "gate": {
+        "threshold": 0.9551325127773816,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9551325127773816,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1464,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.8787515006002401,
+        "precision": 0.9938900203665988,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011777054427413424,
+        "roc_auc": 0.9974238120090521,
+        "pr_auc": 0.9935206336786386,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            202,
+            1464
+          ]
+        ],
+        "accuracy": 0.9577915583116623,
+        "f1": 0.9327811404906021,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "0.5:sigmoid": {
+      "gate": {
+        "threshold": 0.9428370890726007,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9428370890726007,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1512,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.907563025210084,
+        "precision": 0.9940828402366864,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011426810909207186,
+        "roc_auc": 0.9986314958026414,
+        "pr_auc": 0.9970887557687587,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            154,
+            1512
+          ]
+        ],
+        "accuracy": 0.9673934786957391,
+        "f1": 0.9488547223093818,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "0.5:isotonic": {
+      "gate": {
+        "threshold": 0.9588820713933348,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9588820713933348,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1466,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.879951980792317,
+        "precision": 0.9938983050847457,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011548906949714853,
+        "roc_auc": 0.997716278230464,
+        "pr_auc": 0.9938716512700022,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            200,
+            1466
+          ]
+        ],
+        "accuracy": 0.9581916383276655,
+        "f1": 0.9334606813116841,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "0.75:sigmoid": {
+      "gate": {
+        "threshold": 0.9445173260656813,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9445173260656813,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1502,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.9015606242496998,
+        "precision": 0.9940436796823295,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011348658834005147,
+        "roc_auc": 0.9986354577834734,
+        "pr_auc": 0.9971008989296192,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            164,
+            1502
+          ]
+        ],
+        "accuracy": 0.9653930786157231,
+        "f1": 0.9455461126849228,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "0.75:isotonic": {
+      "gate": {
+        "threshold": 0.9473684210526315,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9473684210526315,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1486,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.8919567827130852,
+        "precision": 0.9939799331103679,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011593294215890528,
+        "roc_auc": 0.9977743572676595,
+        "pr_auc": 0.9941927128663239,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            180,
+            1486
+          ]
+        ],
+        "accuracy": 0.9621924384876975,
+        "f1": 0.9402087946852262,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "1.0:sigmoid": {
+      "gate": {
+        "threshold": 0.9481563148413225,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9481563148413225,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1487,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.8925570228091236,
+        "precision": 0.9939839572192514,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011440299446005353,
+        "roc_auc": 0.9986235718409777,
+        "pr_auc": 0.9970761609367332,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            179,
+            1487
+          ]
+        ],
+        "accuracy": 0.9623924784956991,
+        "f1": 0.9405439595192916,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "1.0:isotonic": {
+      "gate": {
+        "threshold": 0.9279932216646027,
+        "feasible_nonzero": true,
+        "bound_constrained": true,
+        "target_fpr": 0.005,
+        "target_ham_fpr": 0.0025
+      },
+      "policy": {
+        "threshold": 0.9279932216646027,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1478,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.8871548619447779,
+        "precision": 0.9939475453934096,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011820679054589273,
+        "roc_auc": 0.9978962782232604,
+        "pr_auc": 0.9948052233691326,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            188,
+            1478
+          ]
+        ],
+        "accuracy": 0.9605921184236847,
+        "f1": 0.9375198223913733,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      }
+    },
+    "frozen_v10": {
+      "policy": {
+        "threshold": 0.938640186397371,
+        "negatives": 3333,
+        "positives": 1666,
+        "false_positives": 9,
+        "true_positives": 1517,
+        "fpr": 0.0027002700270027003,
+        "fpr_upper_95": 0.004707296668022859,
+        "recall": 0.9105642256902761,
+        "precision": 0.9941022280471822,
+        "ham_fpr": 0.0,
+        "spam_fpr": 0.005402160864345739,
+        "ham_fpr_upper_95": 0.0017954661668155307,
+        "brier": 0.011668131981560316,
+        "roc_auc": 0.9982551076236076,
+        "pr_auc": 0.996522175562079,
+        "confusion": [
+          [
+            3324,
+            9
+          ],
+          [
+            149,
+            1517
+          ]
+        ],
+        "accuracy": 0.9683936787357471,
+        "f1": 0.9505012531328321,
+        "nonphishing_group_false_flag_bound": 0.0048874811657492944,
+        "nonphishing_groups": 3210,
+        "ham_group_false_flag_bound": 0.0018261111471989649,
+        "ham_groups": 1639
+      },
+      "gate": {
+        "threshold": 0.938640186397371,
+        "feasible_nonzero": true
+      }
+    }
+  },
+  "baseline_replay": {
+    "threshold": 0.938640186397371,
+    "negatives": 3332,
+    "positives": 1667,
+    "false_positives": 11,
+    "true_positives": 1490,
+    "fpr": 0.0033013205282112846,
+    "fpr_upper_95": 0.005458529764062051,
+    "recall": 0.8938212357528494,
+    "precision": 0.9926715522984677,
+    "ham_fpr": 0.0,
+    "spam_fpr": 0.006602641056422569,
+    "ham_fpr_upper_95": 0.0017965429089430217,
+    "brier": 0.013132166623453134,
+    "roc_auc": 0.9980478694177131,
+    "pr_auc": 0.9961831604399991,
+    "confusion": [
+      [
+        3321,
+        11
+      ],
+      [
+        177,
+        1490
+      ]
+    ],
+    "accuracy": 0.9623924784956991,
+    "f1": 0.9406565656565656,
+    "nonphishing_group_false_flag_bound": 0.0056657547325731,
+    "nonphishing_groups": 3210,
+    "ham_group_false_flag_bound": 0.0018261111471989649,
+    "ham_groups": 1639
+  },
+  "selected_replay": {
+    "threshold": 0.938640186397371,
+    "negatives": 3332,
+    "positives": 1667,
+    "false_positives": 11,
+    "true_positives": 1490,
+    "fpr": 0.0033013205282112846,
+    "fpr_upper_95": 0.005458529764062051,
+    "recall": 0.8938212357528494,
+    "precision": 0.9926715522984677,
+    "ham_fpr": 0.0,
+    "spam_fpr": 0.006602641056422569,
+    "ham_fpr_upper_95": 0.0017965429089430217,
+    "brier": 0.013132166623453134,
+    "roc_auc": 0.9980478694177131,
+    "pr_auc": 0.9961831604399991,
+    "confusion": [
+      [
+        3321,
+        11
+      ],
+      [
+        177,
+        1490
+      ]
+    ],
+    "accuracy": 0.9623924784956991,
+    "f1": 0.9406565656565656,
+    "nonphishing_group_false_flag_bound": 0.0056657547325731,
+    "nonphishing_groups": 3210,
+    "ham_group_false_flag_bound": 0.0018261111471989649,
+    "ham_groups": 1639
+  },
+  "partitions": {
+    "train": 10000,
+    "stack": 4999,
+    "calibration": 4999,
+    "policy": 4999,
+    "test": 4999
+  },
+  "production_ready": false,
+  "note": "Previously inspected v0.10 test split is a development replay, not independent validation. Group bounds measure any false flag within a negative-containing group; approximate grouping does not establish independence. No security deployment.",
+  "key": "aaffc12ad16a6278e196454bd321898b24b4972000358da3571f5e409e341c7e",
+  "bundle_sha256": "c45156090db48c496afa951cd9c19d423437373667e4a4b9ce5a90120eb609e5",
+  "baseline_sha256": "31b77b0f225563fb1d1f1cceb98b28a6085e865e564114eaf652359b972203e6",
+  "cache": {
+    "status": "VERIFIED REUSABLE",
+    "rows": 29996,
+    "verified_embeddings": 29996,
+    "dimension": 384,
+    "missing_or_invalid_batches": [],
+    "fingerprint": "87fea4b120042eddc52b5d6d4a3f722e8cb7373f646ac46d142d2b77f6fb6eab",
+    "encoder_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "note": "Same ordered sample, model manifest, code, device and batch; no neural inference or model retraining."
+  }
+}

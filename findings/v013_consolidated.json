@@ -1,0 +1,903 @@
+{
+  "schema": "v013.1",
+  "resource": {
+    "threads": 2,
+    "profile": "background",
+    "priority": "below normal",
+    "affinity_logical_cpus": 2
+  },
+  "production_ready": false,
+  "multilingual": "DEFERRED",
+  "cache": {
+    "topic": 7523,
+    "phishing": 29996,
+    "topic_fingerprint": "f2203edc51c2eee2cd3d882f6b6f6a5219159890d2ff58ba080fa1179400427e",
+    "phishing_fingerprint": "87fea4b120042eddc52b5d6d4a3f722e8cb7373f646ac46d142d2b77f6fb6eab"
+  },
+  "external": {
+    "status": "COMPLETE",
+    "screen": {
+      "input": 2392,
+      "reference_rows": 365445,
+      "duplicates": 51,
+      "retained": 2341,
+      "groups": 2251
+    },
+    "nazario_parse": {
+      "input": 481,
+      "language_uncertain_or_nonenglish": 89,
+      "eligible": 392,
+      "sampled": 392
+    },
+    "evaluated": 2341,
+    "retained_by_source": {
+      "zenodo_v3": 1993,
+      "nazario_2025": 348
+    },
+    "metrics": {
+      "zenodo_all": {
+        "frozen_v10": {
+          "accuracy": 0.5002508780732564,
+          "macro_f1": 0.33344481605351173,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "roc_auc": 0.9810102999762339,
+          "average_precision": 0.9810124345448444,
+          "brier": 0.48468900675538257,
+          "confusion": [
+            [
+              997,
+              0
+            ],
+            [
+              996,
+              0
+            ]
+          ],
+          "threshold": 0.938640186397371,
+          "fpr_upper_95": 0.0030002367802880476,
+          "family_count": 145,
+          "negative_family_any_false_flag_upper_95": 0.02951304960703993
+        }
+      },
+      "zenodo_generated": {
+        "frozen_v10": {
+          "accuracy": 0.48578947368421055,
+          "macro_f1": 0.3269571377966702,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "roc_auc": 0.9815418770397363,
+          "average_precision": 0.9822473036768126,
+          "brier": 0.49863551272351536,
+          "confusion": [
+            [
+              923,
+              0
+            ],
+            [
+              977,
+              0
+            ]
+          ],
+          "threshold": 0.938640186397371,
+          "fpr_upper_95": 0.003240385681500862,
+          "family_count": 52,
+          "negative_family_any_false_flag_upper_95": 0.10883035576078481
+        }
+      },
+      "zenodo_original": {
+        "frozen_v10": {
+          "accuracy": 0.7956989247311828,
+          "macro_f1": 0.4431137724550898,
+          "f1": 0.0,
+          "balanced_accuracy": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "fpr": 0.0,
+          "roc_auc": 0.9815078236130867,
+          "average_precision": 0.965361077111383,
+          "brier": 0.19976039020213182,
+          "confusion": [
+            [
+              74,
+              0
+            ],
+            [
+              19,
+              0
+            ]
+          ],
+          "threshold": 0.938640186397371,
+          "fpr_upper_95": 0.039674383870313454,
+          "family_count": 93,
+          "negative_family_any_false_flag_upper_95": 0.039674383870313454
+        }
+      },
+      "nazario_2025": {
+        "frozen_v10": {
+          "rows": 348,
+          "positives": 348,
+          "flagged": 0,
+          "recall": 0.0,
+          "fpr": null,
+          "roc_auc": null,
+          "precision": null,
+          "note": "One-class archive; no precision, accuracy or discrimination claim."
+        }
+      }
+    },
+    "independence_verified": false,
+    "provenance": {
+      "Phishing_validation_emails_v3.csv": {
+        "url": "https://zenodo.org/records/23954793/files/Phishing_validation_emails_v3.csv?download=1",
+        "sha256": "d09536161bc6d0e94c98f6c9bb24c0c2898ba94bf28eed8f89367297276eb320",
+        "publisher_md5": "7047687b5a0040907f40b8728cfd3d68",
+        "license": "CC-BY-4.0"
+      },
+      "phishing_v3_metadata.csv": {
+        "url": "https://zenodo.org/records/23954793/files/phishing_v3_metadata.csv?download=1",
+        "sha256": "f1c10cd1dce580c7877ca450a2069007c561781b8d408da07ccd756f07a16732",
+        "publisher_md5": "3b79f7817d7f9f631032689c506b3414",
+        "license": "CC-BY-4.0"
+      },
+      "phishing-2025": {
+        "url": "https://monkey.org/~jose/phishing/phishing-2025",
+        "sha256": "f1fa7e0fe35c9a16f36d9aa20ade7e1d3908d1d0c1d917b8c53c8aa799ec1c8f",
+        "publisher_md5": null,
+        "license": "CC-BY-4.0"
+      }
+    },
+    "note": "No external training/selection/tuning. Zenodo mainly synthetic; original-v1 provenance unverified, includes SMS. Nazario hand-labelled one-class archive, English heuristic; positive-only detection. Exact/prefix full-reference and approximate protected sample screening, not proof of independence."
+  },
+  "note": "No mailbox actions or personal data access. New topic model uses authored seeds and partial old positives; no real-mail accuracy claim without separate annotated data.",
+  "topic_priority": {
+    "origin_counts": {
+      "synthetic_seed": 2754,
+      "synthetic_authored": 600
+    },
+    "partitions": {
+      "train": 3050,
+      "calibration": 76,
+      "policy": 76,
+      "test": 152
+    },
+    "group_counts": {
+      "train": 2821,
+      "calibration": 19,
+      "policy": 19,
+      "test": 38,
+      "external": 0
+    },
+    "isolation": {},
+    "real_sources": {},
+    "metrics": {
+      "topic": {
+        "trained_labels": 16,
+        "requested_labels": 16,
+        "labels": {
+          "Academic": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 0.8888888888888888,
+                "brier": 0.038022756576538086
+              },
+              "separated_hybrid": {
+                "f1": 0.75,
+                "brier": 0.05105635151267052
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.8421052631578947,
+              "precision": 0.7272727272727273,
+              "recall": 1.0,
+              "roc_auc": 1.0,
+              "average_precision": 1.0,
+              "brier": 0.024234848096966743,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.2,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Work": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 0.6666666666666666,
+                "brier": 0.089052215218544
+              },
+              "separated_hybrid": {
+                "f1": 0.7368421052631579,
+                "brier": 0.10461979359388351
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.41025641025641024,
+              "precision": 0.25806451612903225,
+              "recall": 1.0,
+              "roc_auc": 0.962890625,
+              "average_precision": 0.708576146076146,
+              "brier": 0.04433009773492813,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.05849728640168905,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Personal": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.04287899285554886
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.03732679784297943
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.5,
+              "precision": 0.5,
+              "recall": 0.5,
+              "roc_auc": 0.9365234375,
+              "average_precision": 0.6683878256246677,
+              "brier": 0.0319470539689064,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.14963464736938478,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Finance": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.031200900673866272
+              },
+              "separated_hybrid": {
+                "f1": 0.8571428571428571,
+                "brier": 0.040974266827106476
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.17391304347826086,
+              "precision": 0.13333333333333333,
+              "recall": 0.25,
+              "roc_auc": 0.8642578125,
+              "average_precision": 0.19621581809172045,
+              "brier": 0.08139508962631226,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.32070443928241754,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Shopping": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.04057172313332558
+              },
+              "separated_hybrid": {
+                "f1": 0.5454545454545454,
+                "brier": 0.05396323651075363
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "roc_auc": 1.0,
+              "average_precision": 1.0,
+              "brier": 0.02769869565963745,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.14700236991047894,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Promotions": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.000551355245988816
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.0011558419791981578
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "roc_auc": 1.0,
+              "average_precision": 1.0,
+              "brier": 0.00046327945892699063,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.9,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Travel": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.024248290807008743
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.00742348050698638
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 12,
+              "f1": 0.45454545454545453,
+              "precision": 0.5,
+              "recall": 0.4166666666666667,
+              "roc_auc": 0.9529569892473119,
+              "average_precision": 0.6381074779530157,
+              "brier": 0.059756964445114136,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.7,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Job and career": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 0.8571428571428571,
+                "brier": 0.041812147945165634
+              },
+              "separated_hybrid": {
+                "f1": 0.5,
+                "brier": 0.051471345126628876
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 12,
+              "f1": 0.5185185185185185,
+              "precision": 0.4666666666666667,
+              "recall": 0.5833333333333334,
+              "roc_auc": 0.926747311827957,
+              "average_precision": 0.384423621551768,
+              "brier": 0.07470884174108505,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.2,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Security": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.04442215338349342
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.04247842729091644
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 12,
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "roc_auc": 1.0,
+              "average_precision": 1.0,
+              "brier": 0.03320850431919098,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.13346390575170566,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Newsletter": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.04990025982260704
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.05452534928917885
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "roc_auc": 0.91796875,
+              "average_precision": 0.2797691574636234,
+              "brier": 0.052493639290332794,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.10066597163677221,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Account onboarding": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.02900565043091774
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.03572295978665352
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 12,
+              "f1": 0.8571428571428571,
+              "precision": 1.0,
+              "recall": 0.75,
+              "roc_auc": 1.0,
+              "average_precision": 1.0,
+              "brier": 0.04530930519104004,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.23803581371903487,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Greetings": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.004466761834919453
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.0016891728155314922
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "roc_auc": 0.9990234375,
+              "average_precision": 0.9861111111111112,
+              "brier": 0.03388887271285057,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.9,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Content and discussions": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.035613302141427994
+              },
+              "separated_hybrid": {
+                "f1": 0.6666666666666666,
+                "brier": 0.04261237755417824
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.8888888888888888,
+              "precision": 0.8,
+              "recall": 1.0,
+              "roc_auc": 1.0,
+              "average_precision": 1.0,
+              "brier": 0.029006555676460266,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.164628522470594,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Other": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.025541184470057487
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.02002006210386753
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "roc_auc": 0.984375,
+              "average_precision": 0.8073232323232323,
+              "brier": 0.043277233839035034,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.4,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Events and invitations": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 0.7368421052631579,
+                "brier": 0.0779278352856636
+              },
+              "separated_hybrid": {
+                "f1": 0.7272727272727273,
+                "brier": 0.06805770099163055
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.2857142857142857,
+              "precision": 0.2,
+              "recall": 0.5,
+              "roc_auc": 0.8701171875,
+              "average_precision": 0.21451003013503012,
+              "brier": 0.053526781499385834,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.12603099606931212,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Customer support": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.047176193445920944
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.04688809812068939
+              }
+            },
+            "test": {
+              "rows": 136,
+              "positives": 8,
+              "f1": 0.46153846153846156,
+              "precision": 0.3333333333333333,
+              "recall": 0.75,
+              "roc_auc": 0.94140625,
+              "average_precision": 0.46753031087270214,
+              "brier": 0.04723528027534485,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.1,
+              "strict_threshold": 1.000001
+            }
+          }
+        },
+        "test_aggregate": {
+          "rows": 136,
+          "macro_f1": 0.5245389489525645,
+          "micro_f1": 0.5460122699386503,
+          "exact_match": 0.375,
+          "suggestion_coverage": 0.7426470588235294,
+          "strict_coverage": 0.0,
+          "parent_macro_f1": 0.5481698392377853,
+          "multilabel_rows": 8
+        }
+      },
+      "importance": {
+        "trained_labels": 4,
+        "requested_labels": 4,
+        "labels": {
+          "High": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 1.0,
+                "brier": 0.0014985734596848488
+              },
+              "separated_hybrid": {
+                "f1": 1.0,
+                "brier": 0.0005973191000521183
+              }
+            },
+            "test": {
+              "rows": 152,
+              "positives": 8,
+              "f1": 0.2222222222222222,
+              "precision": 1.0,
+              "recall": 0.125,
+              "roc_auc": 0.9704861111111112,
+              "average_precision": 0.7151593810601163,
+              "brier": 0.026064204052090645,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.9,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Important": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 0.6666666666666666,
+                "brier": 0.08313324302434921
+              },
+              "separated_hybrid": {
+                "f1": 0.75,
+                "brier": 0.07477071136236191
+              }
+            },
+            "test": {
+              "rows": 152,
+              "positives": 28,
+              "f1": 0.5633802816901409,
+              "precision": 0.46511627906976744,
+              "recall": 0.7142857142857143,
+              "roc_auc": 0.8047235023041476,
+              "average_precision": 0.6156719009876881,
+              "brier": 0.10978677123785019,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.039189666509628296,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Normal": {
+            "status": "COMPLETE",
+            "selected": "semantic_context",
+            "policy": {
+              "semantic_context": {
+                "f1": 0.7678571428571429,
+                "brier": 0.2106962949037552
+              },
+              "separated_hybrid": {
+                "f1": 0.7619047619047619,
+                "brier": 0.20349816977977753
+              }
+            },
+            "test": {
+              "rows": 152,
+              "positives": 76,
+              "f1": 0.6889952153110048,
+              "precision": 0.5413533834586466,
+              "recall": 0.9473684210526315,
+              "roc_auc": 0.6180747922437674,
+              "average_precision": 0.6207794008354082,
+              "brier": 0.24654428660869598,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.3802950829267502,
+              "strict_threshold": 1.000001
+            }
+          },
+          "Low / informational": {
+            "status": "COMPLETE",
+            "selected": "separated_hybrid",
+            "policy": {
+              "semantic_context": {
+                "f1": 0.7843137254901961,
+                "brier": 0.11184439063072205
+              },
+              "separated_hybrid": {
+                "f1": 0.9090909090909091,
+                "brier": 0.0809653252363205
+              }
+            },
+            "test": {
+              "rows": 152,
+              "positives": 40,
+              "f1": 0.6666666666666666,
+              "precision": 1.0,
+              "recall": 0.5,
+              "roc_auc": 0.9709821428571428,
+              "average_precision": 0.9315365186554735,
+              "brier": 0.06584636867046356,
+              "strict_accepted": 0,
+              "strict_accepted_groups": 0,
+              "strict_errors": 0,
+              "strict_group_error_upper_95": 1.0,
+              "threshold": 0.7,
+              "strict_threshold": 1.000001
+            }
+          }
+        },
+        "test_aggregate": {
+          "rows": 152,
+          "macro_f1": 0.597384486858171,
+          "micro_f1": 0.6644736842105263,
+          "exact_match": 0.6644736842105263,
+          "suggestion_coverage": 1.0,
+          "strict_coverage": 0.0
+        }
+      }
+    },
+    "bundle_sha256": "bdcf9133fba591a01c5d13fe5cd6a2366af7d4e3b39c644b95270472cb434c3f",
+    "note": "Authored families, legacy labels partial; old subject/body reconstructed approximately. Synthetic evaluation not independent real-world evidence. Strict gate group-level, insufficient evidence may reject all."
+  },
+  "enron_context_adaptation": {
+    "status": "COMPLETE",
+    "train_rows": 138,
+    "test_rows": 555,
+    "train_groups": 71,
+    "test_groups": 1,
+    "majority_accuracy": 0.8954954954954955,
+    "models": {
+      "semantic_context": {
+        "rows": 555,
+        "accuracy": 0.6468468468468469,
+        "macro_f1": 0.4319073352147325,
+        "balanced_accuracy": 0.5930695282807958,
+        "labels": [
+          "Job and career",
+          "Personal",
+          "Work"
+        ],
+        "confusion": [
+          [
+            32,
+            0,
+            8
+          ],
+          [
+            7,
+            6,
+            5
+          ],
+          [
+            151,
+            25,
+            321
+          ]
+        ],
+        "predicted_counts": {
+          "Job and career": 190,
+          "Work": 334,
+          "Personal": 31
+        }
+      },
+      "separated_hybrid": {
+        "rows": 555,
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.4286311914323963,
+        "balanced_accuracy": 0.4528672032193159,
+        "labels": [
+          "Job and career",
+          "Personal",
+          "Work"
+        ],
+        "confusion": [
+          [
+            17,
+            0,
+            23
+          ],
+          [
+            6,
+            0,
+            12
+          ],
+          [
+            33,
+            0,
+            464
+          ]
+        ],
+        "predicted_counts": {
+          "Work": 499,
+          "Job and career": 56
+        }
+      }
+    },
+    "note": "Previously inspected Enron coarse genres, largest-group sensitivity only; subject/body approximate. No selection or deployment."
+  },
+  "english_security": {
+    "eligible_english_heuristic": 12386,
+    "partitions": {
+      "train": 4141,
+      "stack": 2033,
+      "calibration": 2094,
+      "policy": 2099,
+      "test": 2019
+    },
+    "note": "Original corpus mixed email/SMS and unknown language. Heuristic English subset; labels are corpus classes, not user consent. Original test is development replay.",
+    "status": "SKIPPED: insufficient support"
+  },
+  "elapsed_seconds": 975.422
+}

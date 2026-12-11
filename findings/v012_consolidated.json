@@ -1,0 +1,947 @@
+{
+  "schema": "v012.1",
+  "resource": {
+    "threads": 2,
+    "profile": "background",
+    "priority": "below normal",
+    "affinity_logical_cpus": 2
+  },
+  "production_ready": false,
+  "cache": {
+    "topic": 7523,
+    "spaphish": 1339,
+    "topic_key": "f2203edc51c2eee2cd3d882f6b6f6a5219159890d2ff58ba080fa1179400427e",
+    "spanish_key": "37d9ba2fe11c8a6cc539620ec4cd15068ed8ecad39728b6527c7e708b1d98c82",
+    "original_phishing": 29996
+  },
+  "enron_group_audit": {
+    "rows": 693,
+    "groups": 72,
+    "largest_group": 555,
+    "largest_fraction": 0.8008658008658008,
+    "top_group_sizes": [
+      555,
+      15,
+      14,
+      9,
+      8,
+      6,
+      3,
+      3,
+      3,
+      3
+    ],
+    "sender_groups": 112,
+    "thread_groups": 557,
+    "status": "UNBALANCED; do not split connected group",
+    "class_group_support": {
+      "Job and career": 12,
+      "Personal": 5,
+      "Work": 63
+    },
+    "largest_sender_group": 361,
+    "largest_thread_group": 7,
+    "largest_group_holdout": {
+      "train": 138,
+      "test": 555,
+      "models": {
+        "class_balanced": {
+          "rows": 555,
+          "accuracy": 0.8540540540540541,
+          "macro_f1": 0.5394352198202951,
+          "balanced_accuracy": 0.608992845964677,
+          "labels": [
+            "Job and career",
+            "Personal",
+            "Work"
+          ],
+          "confusion": [
+            [
+              31,
+              0,
+              9
+            ],
+            [
+              8,
+              3,
+              7
+            ],
+            [
+              50,
+              7,
+              440
+            ]
+          ],
+          "predicted_counts": {
+            "Work": 456,
+            "Job and career": 89,
+            "Personal": 10
+          }
+        },
+        "class_and_group_balanced": {
+          "rows": 555,
+          "accuracy": 0.8756756756756757,
+          "macro_f1": 0.5602756732666964,
+          "balanced_accuracy": 0.5940532081377151,
+          "labels": [
+            "Job and career",
+            "Personal",
+            "Work"
+          ],
+          "confusion": [
+            [
+              28,
+              0,
+              12
+            ],
+            [
+              6,
+              3,
+              9
+            ],
+            [
+              39,
+              3,
+              455
+            ]
+          ],
+          "predicted_counts": {
+            "Work": 476,
+            "Personal": 6,
+            "Job and career": 73
+          }
+        }
+      },
+      "majority_train_label": "Work",
+      "note": "Fixed development-only sensitivity experiment on previously inspected Enron; one test group, not independent evidence; no model selection."
+    }
+  },
+  "romanian": {
+    "provenance": {
+      "repo": "readerbench/ro-business-emails",
+      "revision": "4d043bfb730928356b03c594446935a2d1842030",
+      "files": {
+        "default/test/0000.parquet": "0e80c18f778a75ce56b1927a2334af89334b1e5733b6b2de00e0150309441348",
+        "default/train/0000.parquet": "5469747fa9a9f6775c5b6b2a731dd87da60b0514ae56799df56e40f9bb62ffcd",
+        "default/val/0000.parquet": "a527627b00bede7bc47ad0a977059916484fc1c340eaac5a300b9ee945481336"
+      },
+      "license": "Apache-2.0",
+      "origin": "human_annotated_business_email"
+    },
+    "screen": {
+      "input": 1447,
+      "reference_rows": 365445,
+      "short": 8,
+      "duplicates": 2,
+      "conflicts": 7,
+      "retained": 1430,
+      "groups": 1427
+    },
+    "tasks": {
+      "business": {
+        "status": "COMPLETE",
+        "axis": "business",
+        "selected": "semantic",
+        "policy_candidates": {
+          "semantic": {
+            "accuracy": 0.8547486033519553,
+            "macro_f1": 0.6977922077922079,
+            "f1": 0.9155844155844156,
+            "balanced_accuracy": 0.6684422921711057,
+            "precision": 0.8785046728971962,
+            "recall": 0.9559322033898305,
+            "fpr": 0.6190476190476191,
+            "roc_auc": 0.8326607479149852,
+            "average_precision": 0.9464083959858883,
+            "brier": 0.10132267326116562,
+            "confusion": [
+              [
+                24,
+                39
+              ],
+              [
+                13,
+                282
+              ]
+            ],
+            "threshold": 0.5
+          },
+          "semantic_structure": {
+            "accuracy": 0.8463687150837989,
+            "macro_f1": 0.6776517197911038,
+            "f1": 0.9108589951377634,
+            "balanced_accuracy": 0.6508743610438525,
+            "precision": 0.8726708074534162,
+            "recall": 0.9525423728813559,
+            "fpr": 0.6507936507936508,
+            "roc_auc": 0.8125638956147432,
+            "average_precision": 0.9385566065560843,
+            "brier": 0.11044085770845413,
+            "confusion": [
+              [
+                22,
+                41
+              ],
+              [
+                14,
+                281
+              ]
+            ],
+            "threshold": 0.5
+          }
+        },
+        "test": {
+          "accuracy": 0.8935574229691877,
+          "macro_f1": 0.7927209387605427,
+          "f1": 0.9372937293729373,
+          "balanced_accuracy": 0.7636139967195189,
+          "precision": 0.9131832797427653,
+          "recall": 0.9627118644067797,
+          "fpr": 0.43548387096774194,
+          "roc_auc": 0.8998359759431382,
+          "average_precision": 0.9742148116012528,
+          "brier": 0.07981126010417938,
+          "confusion": [
+            [
+              35,
+              27
+            ],
+            [
+              11,
+              284
+            ]
+          ],
+          "threshold": 0.5
+        },
+        "group_audit": {
+          "rows": 1430,
+          "groups": 1427,
+          "largest_group": 2,
+          "largest_fraction": 0.0013986013986013986,
+          "top_group_sizes": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "partitions": {
+          "train": {
+            "rows": 358,
+            "groups": 357,
+            "classes": {
+              "1": 296,
+              "0": 62
+            }
+          },
+          "calibration": {
+            "rows": 357,
+            "groups": 356,
+            "classes": {
+              "1": 295,
+              "0": 62
+            }
+          },
+          "policy": {
+            "rows": 358,
+            "groups": 357,
+            "classes": {
+              "1": 295,
+              "0": 63
+            }
+          },
+          "test": {
+            "rows": 357,
+            "groups": 357,
+            "classes": {
+              "1": 295,
+              "0": 62
+            }
+          }
+        },
+        "note": "Within-corpus group-disjoint test; approximate template grouping, not source independence. No deployment."
+      },
+      "action_required": {
+        "status": "COMPLETE",
+        "axis": "action_required",
+        "selected": "semantic_structure",
+        "policy_candidates": {
+          "semantic": {
+            "accuracy": 0.7142857142857143,
+            "macro_f1": 0.692511653043302,
+            "f1": 0.6106870229007634,
+            "balanced_accuracy": 0.6887755102040817,
+            "precision": 0.6956521739130435,
+            "recall": 0.54421768707483,
+            "fpr": 0.16666666666666666,
+            "roc_auc": 0.754842889536767,
+            "average_precision": 0.6569690698621743,
+            "brier": 0.19840973615646362,
+            "confusion": [
+              [
+                175,
+                35
+              ],
+              [
+                67,
+                80
+              ]
+            ],
+            "threshold": 0.5
+          },
+          "semantic_structure": {
+            "accuracy": 0.7170868347338936,
+            "macro_f1": 0.695034381264114,
+            "f1": 0.6130268199233716,
+            "balanced_accuracy": 0.691156462585034,
+            "precision": 0.7017543859649122,
+            "recall": 0.54421768707483,
+            "fpr": 0.1619047619047619,
+            "roc_auc": 0.7545513443472628,
+            "average_precision": 0.6588748170587607,
+            "brier": 0.19868335127830505,
+            "confusion": [
+              [
+                176,
+                34
+              ],
+              [
+                67,
+                80
+              ]
+            ],
+            "threshold": 0.5
+          }
+        },
+        "test": {
+          "accuracy": 0.7226890756302521,
+          "macro_f1": 0.708027327776355,
+          "f1": 0.6425992779783394,
+          "balanced_accuracy": 0.7051020408163265,
+          "precision": 0.6846153846153846,
+          "recall": 0.6054421768707483,
+          "fpr": 0.19523809523809524,
+          "roc_auc": 0.7701004211208292,
+          "average_precision": 0.7184923819590592,
+          "brier": 0.19656173884868622,
+          "confusion": [
+            [
+              169,
+              41
+            ],
+            [
+              58,
+              89
+            ]
+          ],
+          "threshold": 0.5
+        },
+        "group_audit": {
+          "rows": 1430,
+          "groups": 1427,
+          "largest_group": 2,
+          "largest_fraction": 0.0013986013986013986,
+          "top_group_sizes": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "partitions": {
+          "train": {
+            "rows": 359,
+            "groups": 357,
+            "classes": {
+              "1": 148,
+              "0": 211
+            }
+          },
+          "calibration": {
+            "rows": 357,
+            "groups": 356,
+            "classes": {
+              "1": 147,
+              "0": 210
+            }
+          },
+          "policy": {
+            "rows": 357,
+            "groups": 357,
+            "classes": {
+              "1": 147,
+              "0": 210
+            }
+          },
+          "test": {
+            "rows": 357,
+            "groups": 357,
+            "classes": {
+              "0": 210,
+              "1": 147
+            }
+          }
+        },
+        "note": "Within-corpus group-disjoint test; approximate template grouping, not source independence. No deployment."
+      },
+      "spam": {
+        "status": "COMPLETE",
+        "axis": "spam",
+        "selected": "semantic_structure",
+        "policy_candidates": {
+          "semantic": {
+            "accuracy": 0.9355742296918768,
+            "macro_f1": 0.8773250862803101,
+            "f1": 0.7927927927927928,
+            "balanced_accuracy": 0.8642601776035059,
+            "precision": 0.8301886792452831,
+            "recall": 0.7586206896551724,
+            "fpr": 0.030100334448160536,
+            "roc_auc": 0.9750317149117749,
+            "average_precision": 0.8699913838286168,
+            "brier": 0.04574788361787796,
+            "confusion": [
+              [
+                290,
+                9
+              ],
+              [
+                14,
+                44
+              ]
+            ],
+            "threshold": 0.5
+          },
+          "semantic_structure": {
+            "accuracy": 0.938375350140056,
+            "macro_f1": 0.87999633296663,
+            "f1": 0.7962962962962963,
+            "balanced_accuracy": 0.8589839695536847,
+            "precision": 0.86,
+            "recall": 0.7413793103448276,
+            "fpr": 0.023411371237458192,
+            "roc_auc": 0.9591165955483796,
+            "average_precision": 0.8825607762121878,
+            "brier": 0.048074107617139816,
+            "confusion": [
+              [
+                292,
+                7
+              ],
+              [
+                15,
+                43
+              ]
+            ],
+            "threshold": 0.5
+          }
+        },
+        "test": {
+          "accuracy": 0.9301675977653632,
+          "macro_f1": 0.874019959742691,
+          "f1": 0.7899159663865546,
+          "balanced_accuracy": 0.8765659543109801,
+          "precision": 0.7833333333333333,
+          "recall": 0.7966101694915254,
+          "fpr": 0.043478260869565216,
+          "roc_auc": 0.9614534323451052,
+          "average_precision": 0.8769727971999872,
+          "brier": 0.05307229608297348,
+          "confusion": [
+            [
+              286,
+              13
+            ],
+            [
+              12,
+              47
+            ]
+          ],
+          "threshold": 0.5
+        },
+        "group_audit": {
+          "rows": 1430,
+          "groups": 1427,
+          "largest_group": 2,
+          "largest_fraction": 0.0013986013986013986,
+          "top_group_sizes": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "partitions": {
+          "train": {
+            "rows": 358,
+            "groups": 357,
+            "classes": {
+              "1": 58,
+              "0": 300
+            }
+          },
+          "calibration": {
+            "rows": 357,
+            "groups": 356,
+            "classes": {
+              "0": 299,
+              "1": 58
+            }
+          },
+          "policy": {
+            "rows": 357,
+            "groups": 356,
+            "classes": {
+              "0": 299,
+              "1": 58
+            }
+          },
+          "test": {
+            "rows": 358,
+            "groups": 358,
+            "classes": {
+              "0": 299,
+              "1": 59
+            }
+          }
+        },
+        "note": "Within-corpus group-disjoint test; approximate template grouping, not source independence. No deployment."
+      },
+      "automated": {
+        "status": "COMPLETE",
+        "axis": "automated",
+        "selected": "semantic_structure",
+        "policy_candidates": {
+          "semantic": {
+            "accuracy": 0.907563025210084,
+            "macro_f1": 0.8627450980392157,
+            "f1": 0.7843137254901961,
+            "balanced_accuracy": 0.8644877317849784,
+            "precision": 0.7792207792207793,
+            "recall": 0.7894736842105263,
+            "fpr": 0.060498220640569395,
+            "roc_auc": 0.9505993631766247,
+            "average_precision": 0.8362885940166763,
+            "brier": 0.07124491780996323,
+            "confusion": [
+              [
+                264,
+                17
+              ],
+              [
+                16,
+                60
+              ]
+            ],
+            "threshold": 0.5
+          },
+          "semantic_structure": {
+            "accuracy": 0.9103641456582633,
+            "macro_f1": 0.8649645390070921,
+            "f1": 0.7866666666666666,
+            "balanced_accuracy": 0.8614675032777673,
+            "precision": 0.7972972972972973,
+            "recall": 0.7763157894736842,
+            "fpr": 0.05338078291814947,
+            "roc_auc": 0.9522850721108822,
+            "average_precision": 0.8650327010324061,
+            "brier": 0.06480565667152405,
+            "confusion": [
+              [
+                266,
+                15
+              ],
+              [
+                17,
+                59
+              ]
+            ],
+            "threshold": 0.5
+          }
+        },
+        "test": {
+          "accuracy": 0.9327731092436975,
+          "macro_f1": 0.8945139367674579,
+          "f1": 0.8309859154929577,
+          "balanced_accuracy": 0.8757023787226073,
+          "precision": 0.8939393939393939,
+          "recall": 0.7763157894736842,
+          "fpr": 0.02491103202846975,
+          "roc_auc": 0.9742461135044015,
+          "average_precision": 0.9396384567607647,
+          "brier": 0.04596180096268654,
+          "confusion": [
+            [
+              274,
+              7
+            ],
+            [
+              17,
+              59
+            ]
+          ],
+          "threshold": 0.5
+        },
+        "group_audit": {
+          "rows": 1430,
+          "groups": 1427,
+          "largest_group": 2,
+          "largest_fraction": 0.0013986013986013986,
+          "top_group_sizes": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "partitions": {
+          "train": {
+            "rows": 359,
+            "groups": 357,
+            "classes": {
+              "1": 77,
+              "0": 282
+            }
+          },
+          "calibration": {
+            "rows": 357,
+            "groups": 357,
+            "classes": {
+              "0": 281,
+              "1": 76
+            }
+          },
+          "policy": {
+            "rows": 357,
+            "groups": 357,
+            "classes": {
+              "1": 76,
+              "0": 281
+            }
+          },
+          "test": {
+            "rows": 357,
+            "groups": 356,
+            "classes": {
+              "1": 76,
+              "0": 281
+            }
+          }
+        },
+        "note": "Within-corpus group-disjoint test; approximate template grouping, not source independence. No deployment."
+      }
+    },
+    "bundle_sha256": "295f56c2d21ea5e4cb61e421e6606d8e8a683c11092dfad3c2011c8960b17763"
+  },
+  "spearphish": {
+    "source_doi": "10.17632/h4bxjk84jb.2",
+    "sha256": "12c4f5fbd6458fe0a73f44db4abd634f04055e64e40d8d104f7cece5ce53ae32",
+    "screen": {
+      "input": 3006,
+      "reference_rows": 365445,
+      "protected_overlap": 6,
+      "duplicates": 11,
+      "approx_protected_overlap": 435,
+      "retained": 2554,
+      "groups": 2369
+    },
+    "status": "COMPLETE",
+    "axis": "spear_phishing",
+    "selected": "semantic_structure",
+    "policy_candidates": {
+      "semantic": {
+        "accuracy": 0.8699059561128527,
+        "macro_f1": 0.8396863599897069,
+        "f1": 0.9092896174863389,
+        "balanced_accuracy": 0.8477011494252873,
+        "precision": 0.9223946784922394,
+        "recall": 0.896551724137931,
+        "fpr": 0.20114942528735633,
+        "roc_auc": 0.9432099682917163,
+        "average_precision": 0.981612917111016,
+        "brier": 0.08442071825265884,
+        "confusion": [
+          [
+            139,
+            35
+          ],
+          [
+            48,
+            416
+          ]
+        ],
+        "threshold": 0.5
+      },
+      "semantic_source_transfer": {
+        "accuracy": 0.8605015673981191,
+        "macro_f1": 0.8251112651112651,
+        "f1": 0.9037837837837838,
+        "balanced_accuracy": 0.826867816091954,
+        "precision": 0.9067245119305857,
+        "recall": 0.9008620689655172,
+        "fpr": 0.2471264367816092,
+        "roc_auc": 0.9387386048355133,
+        "average_precision": 0.979523924081352,
+        "brier": 0.08958441764116287,
+        "confusion": [
+          [
+            131,
+            43
+          ],
+          [
+            46,
+            418
+          ]
+        ],
+        "threshold": 0.5
+      },
+      "semantic_structure": {
+        "accuracy": 0.8714733542319749,
+        "macro_f1": 0.8424064970117602,
+        "f1": 0.9100877192982456,
+        "balanced_accuracy": 0.8523706896551724,
+        "precision": 0.9263392857142857,
+        "recall": 0.8943965517241379,
+        "fpr": 0.1896551724137931,
+        "roc_auc": 0.9384784978200554,
+        "average_precision": 0.9799505998252113,
+        "brier": 0.08883962035179138,
+        "confusion": [
+          [
+            141,
+            33
+          ],
+          [
+            49,
+            415
+          ]
+        ],
+        "threshold": 0.5
+      }
+    },
+    "test": {
+      "accuracy": 0.8808777429467085,
+      "macro_f1": 0.8503918543659363,
+      "f1": 0.91792656587473,
+      "balanced_accuracy": 0.8516522988505747,
+      "precision": 0.9199134199134199,
+      "recall": 0.915948275862069,
+      "fpr": 0.21264367816091953,
+      "roc_auc": 0.9446343638525564,
+      "average_precision": 0.9820816473134303,
+      "brier": 0.08424603193998337,
+      "confusion": [
+        [
+          137,
+          37
+        ],
+        [
+          39,
+          425
+        ]
+      ],
+      "threshold": 0.5
+    },
+    "group_audit": {
+      "rows": 2554,
+      "groups": 2369,
+      "largest_group": 5,
+      "largest_fraction": 0.001957713390759593,
+      "top_group_sizes": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3
+      ]
+    },
+    "partitions": {
+      "train": {
+        "rows": 640,
+        "groups": 597,
+        "classes": {
+          "1": 465,
+          "0": 175
+        }
+      },
+      "calibration": {
+        "rows": 638,
+        "groups": 596,
+        "classes": {
+          "1": 464,
+          "0": 174
+        }
+      },
+      "policy": {
+        "rows": 638,
+        "groups": 593,
+        "classes": {
+          "1": 464,
+          "0": 174
+        }
+      },
+      "test": {
+        "rows": 638,
+        "groups": 583,
+        "classes": {
+          "1": 464,
+          "0": 174
+        }
+      }
+    },
+    "note": "Within-corpus group-disjoint test; approximate template grouping, not source independence. No deployment. SpaPhish and original test replays are development only; not used to select candidates.",
+    "strict_gate": {
+      "threshold": 1.000001,
+      "feasible_nonzero": false,
+      "bound_constrained": true,
+      "target_fpr": 0.005,
+      "target_ham_fpr": 0.0025
+    },
+    "strict_test": {
+      "threshold": 1.000001,
+      "negatives": 174,
+      "positives": 464,
+      "false_positives": 0,
+      "true_positives": 0,
+      "fpr": 0.0,
+      "fpr_upper_95": 0.01706948906935419,
+      "recall": 0.0,
+      "precision": null,
+      "ham_fpr": 0.0,
+      "spam_fpr": null,
+      "ham_fpr_upper_95": 0.01706948906935419,
+      "brier": 0.08424603193998337,
+      "roc_auc": 0.9446343638525564,
+      "pr_auc": 0.9820816473134303,
+      "confusion": [
+        [
+          174,
+          0
+        ],
+        [
+          464,
+          0
+        ]
+      ]
+    },
+    "bundle_sha256": "12e4a8b40668b0493a54994703a941f5c5a15294fee00d234cafca95a81b90c7",
+    "frozen_baseline_test": {
+      "accuracy": 0.38087774294670845,
+      "macro_f1": 0.3674368403217912,
+      "f1": 0.27522935779816515,
+      "balanced_accuracy": 0.5635775862068966,
+      "precision": 0.9259259259259259,
+      "recall": 0.16163793103448276,
+      "fpr": 0.034482758620689655,
+      "roc_auc": 0.6389343043995244,
+      "average_precision": 0.8225748182995621,
+      "brier": 0.24599406090841391,
+      "confusion": [
+        [
+          168,
+          6
+        ],
+        [
+          389,
+          75
+        ]
+      ],
+      "threshold": 0.938640186397371
+    },
+    "spaphish_development_replay": {
+      "accuracy": 0.45332337565347275,
+      "macro_f1": 0.4246336996336997,
+      "f1": 0.29615384615384616,
+      "balanced_accuracy": 0.45553428471980506,
+      "precision": 0.4230769230769231,
+      "recall": 0.22781065088757396,
+      "fpr": 0.3167420814479638,
+      "roc_auc": 0.4197591189411586,
+      "average_precision": 0.4784161381411468,
+      "brier": 0.34888190031051636,
+      "confusion": [
+        [
+          453,
+          210
+        ],
+        [
+          522,
+          154
+        ]
+      ],
+      "threshold": 0.5
+    },
+    "source_retention_development_replay": {
+      "accuracy": 0.6821364272854571,
+      "macro_f1": 0.6690516380638003,
+      "f1": 0.6032459425717853,
+      "balanced_accuracy": 0.6927597073622491,
+      "precision": 0.5166809238665526,
+      "recall": 0.7246550689862028,
+      "fpr": 0.33913565426170467,
+      "roc_auc": 0.740978394957263,
+      "average_precision": 0.5249759074837628,
+      "brier": 0.214117169380188,
+      "confusion": [
+        [
+          2202,
+          1130
+        ],
+        [
+          459,
+          1208
+        ]
+      ],
+      "threshold": 0.5
+    }
+  },
+  "cpu_benchmark": {
+    "status": "COMPLETE",
+    "examples": 16,
+    "float_seconds_median": 0.370403999928385,
+    "weights_sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+    "note": "Authored examples only; latency and numerical similarity, not classification validation. No cache or production model replacement.",
+    "float_state_bytes": 470690865,
+    "int8": {
+      "mean_cosine": 0.9822532659478888,
+      "minimum_cosine": 0.9725478515092488,
+      "max_abs_error": 0.0391420831438154,
+      "numerical_gate": false,
+      "seconds_median": 0.26478209998458624,
+      "speedup": 1.3989012095226503,
+      "state_bytes": 406603597,
+      "status": "COMPLETE"
+    }
+  },
+  "note": "No local annotation, mailbox actions or GPU. Previously inspected SpaPhish only frozen replay; no benchmark tuning.",
+  "elapsed_seconds": 1575.875
+}

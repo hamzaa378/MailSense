@@ -1,0 +1,576 @@
+{
+  "schema": "v011.consolidated.1",
+  "resource": {
+    "threads": 2,
+    "profile": "background",
+    "priority": "below normal",
+    "affinity_logical_cpus": 2
+  },
+  "cache": {
+    "topic_rows": 7523,
+    "topic_fingerprint": "f2203edc51c2eee2cd3d882f6b6f6a5219159890d2ff58ba080fa1179400427e",
+    "spanish_rows": 1339,
+    "spanish_fingerprint": "37d9ba2fe11c8a6cc539620ec4cd15068ed8ecad39728b6527c7e708b1d98c82",
+    "neural_inference_rows": 0
+  },
+  "topic": {
+    "frozen_seed_replay": {
+      "macro_f1": 0.8627466085676054,
+      "micro_f1": 0.9078889378580872,
+      "exact_match": 0.8557483731019523,
+      "suggestion_coverage": 0.9859002169197397,
+      "strict_coverage": 0.0,
+      "strict_label_precision": null,
+      "per_label": {
+        "Customer support": {
+          "support": 133,
+          "f1": 0.8951048951048951,
+          "precision": 0.8366013071895425,
+          "recall": 0.9624060150375939,
+          "brier": 0.01954036259039204,
+          "roc_auc": 0.9909374195946139,
+          "average_precision": 0.9616464498057424,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Events and invitations": {
+          "support": 262,
+          "f1": 0.9429097605893186,
+          "precision": 0.9110320284697508,
+          "recall": 0.9770992366412213,
+          "brier": 0.027715779204316723,
+          "roc_auc": 0.9910363173721952,
+          "average_precision": 0.9733170571954948,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Finance": {
+          "support": 185,
+          "f1": 0.9468085106382979,
+          "precision": 0.9319371727748691,
+          "recall": 0.9621621621621622,
+          "brier": 0.014047586314089441,
+          "roc_auc": 0.997858373977777,
+          "average_precision": 0.9917944591933375,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Job and career": {
+          "support": 22,
+          "f1": 0.8888888888888888,
+          "precision": 0.8695652173913043,
+          "recall": 0.9090909090909091,
+          "brier": 0.0036792558247048033,
+          "roc_auc": 0.9724242424242424,
+          "average_precision": 0.9183103856201632,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Newsletter": {
+          "support": 34,
+          "f1": 0.6153846153846154,
+          "precision": 0.6451612903225806,
+          "recall": 0.5882352941176471,
+          "brier": 0.021499703267370166,
+          "roc_auc": 0.9696277159512453,
+          "average_precision": 0.6258195423565946,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Personal": {
+          "support": 173,
+          "f1": 0.8710601719197708,
+          "precision": 0.8636363636363636,
+          "recall": 0.8786127167630058,
+          "brier": 0.029278354472794522,
+          "roc_auc": 0.9886476766710142,
+          "average_precision": 0.9654651909959031,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Promotions": {
+          "support": 19,
+          "f1": 0.7428571428571429,
+          "precision": 0.8125,
+          "recall": 0.6842105263157895,
+          "brier": 0.008506219410954209,
+          "roc_auc": 0.9971440228478172,
+          "average_precision": 0.8874149715551871,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Travel": {
+          "support": 109,
+          "f1": 0.9622641509433962,
+          "precision": 0.9902912621359223,
+          "recall": 0.9357798165137615,
+          "brier": 0.005375775837901446,
+          "roc_auc": 0.9977430966970221,
+          "average_precision": 0.989553652734436,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        },
+        "Work": {
+          "support": 161,
+          "f1": 0.8994413407821229,
+          "precision": 0.817258883248731,
+          "recall": 1.0,
+          "brier": 0.032513169548009105,
+          "roc_auc": 0.98452510181928,
+          "average_precision": 0.893873995519038,
+          "strict_accepted": 0,
+          "strict_errors": 0,
+          "strict_precision": null,
+          "strict_error_upper_95": 1.0
+        }
+      }
+    },
+    "frozen_replay": {
+      "evaluated": 693,
+      "label_counts": {
+        "Work": 615,
+        "Personal": 22,
+        "Job and career": 56
+      },
+      "top1_accuracy": 0.030303030303030304,
+      "top1_report": {
+        "Customer support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Events and invitations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Finance": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Job and career": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 56.0
+        },
+        "Personal": {
+          "precision": 0.07368421052631578,
+          "recall": 0.9545454545454546,
+          "f1-score": 0.13680781758957655,
+          "support": 22.0
+        },
+        "Travel": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "Work": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 615.0
+        },
+        "accuracy": 0.030303030303030304,
+        "macro avg": {
+          "precision": 0.010526315789473684,
+          "recall": 0.13636363636363638,
+          "f1-score": 0.01954397394136808,
+          "support": 693.0
+        },
+        "weighted avg": {
+          "precision": 0.0023391812865497076,
+          "recall": 0.030303030303030304,
+          "f1-score": 0.004343105320304018,
+          "support": 693.0
+        }
+      },
+      "suggestion_coverage": 0.21212121212121213,
+      "annotated_label_recall": 0.020202020202020204,
+      "strict_coverage": 0.0,
+      "strict_agreement_with_observed_label": null,
+      "note": "Historical Enron coarse single-label mapping only; extra predicted topics may be unannotated. Not modern Gmail validation. No external tuning."
+    },
+    "batch_max_abs_difference": 0.0,
+    "raw_genre_counts": {
+      "1": 467,
+      "6": 96,
+      "3": 52,
+      "2": 22,
+      "5": 56
+    },
+    "genre_mapping_counts": {
+      "1 -> Work": 467,
+      "6 -> Work": 96,
+      "3 -> Work": 52,
+      "2 -> Personal": 22,
+      "5 -> Job and career": 56
+    },
+    "restricted_coarse_diagnostic": {
+      "rows": 693,
+      "accuracy": 0.13852813852813853,
+      "macro_f1": 0.10511374165406696,
+      "balanced_accuracy": 0.3788521099496709,
+      "labels": [
+        "Job and career",
+        "Personal",
+        "Work"
+      ],
+      "confusion": [
+        [
+          1,
+          52,
+          3
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          0,
+          542,
+          73
+        ]
+      ],
+      "predicted_counts": {
+        "Personal": 616,
+        "Work": 76,
+        "Job and career": 1
+      }
+    },
+    "majority_baseline": 0.8874458874458875,
+    "embedding_shift": {
+      "reference_rows": 2762,
+      "target_rows": 693,
+      "centroid_cosine": 0.9789541959762573,
+      "mean_vector_l2_distance": 0.1901468187570572,
+      "reference_mean_norm": 1.0,
+      "target_mean_norm": 1.0
+    },
+    "lexical_seed_test": {
+      "rows": 922,
+      "mean_nonzero_features": 1206.0075921908895,
+      "zero_feature_rows": 0
+    },
+    "lexical_enron": {
+      "rows": 693,
+      "mean_nonzero_features": 2975.251082251082,
+      "zero_feature_rows": 0
+    },
+    "preprocessing_seed": {
+      "rows": 922,
+      "changed_by_gmail_style_preprocessing": 69,
+      "empty_after_preprocessing": 0,
+      "mean_raw_characters": 475.7765726681128,
+      "mean_clean_characters": 475.62039045553144,
+      "note": "Approximate reconstruction from first newline; prepared records do not preserve original subject/body separately. No new predictions or claimed parity from this diagnostic."
+    },
+    "preprocessing_enron": {
+      "rows": 693,
+      "changed_by_gmail_style_preprocessing": 442,
+      "empty_after_preprocessing": 2,
+      "mean_raw_characters": 2542.989898989899,
+      "mean_clean_characters": 1918.4083694083695,
+      "note": "Approximate reconstruction from first newline; prepared records do not preserve original subject/body separately. No new predictions or claimed parity from this diagnostic."
+    },
+    "note": "Coarse restriction uses known benchmark label support; diagnostic only, not a deployable router. Historical labels and original seed taxonomy differ."
+  },
+  "enron_adaptation": {
+    "group_support": {
+      "Job and career": 12,
+      "Personal": 5,
+      "Work": 63
+    },
+    "note": "Enron development-only group-disjoint CV; prior external corpus already inspected. Fixed E5 LR, no hyperparameter selection, no persisted classifier.",
+    "status": "COMPLETE",
+    "folds": [
+      {
+        "train": 138,
+        "test": 555,
+        "train_groups": 71,
+        "test_groups": 1
+      },
+      {
+        "train": 624,
+        "test": 69,
+        "train_groups": 36,
+        "test_groups": 36
+      },
+      {
+        "train": 624,
+        "test": 69,
+        "train_groups": 37,
+        "test_groups": 35
+      }
+    ],
+    "adapted": {
+      "rows": 693,
+      "accuracy": 0.8571428571428571,
+      "macro_f1": 0.5562542418042059,
+      "balanced_accuracy": 0.6292665329250695,
+      "labels": [
+        "Job and career",
+        "Personal",
+        "Work"
+      ],
+      "confusion": [
+        [
+          46,
+          0,
+          10
+        ],
+        [
+          10,
+          4,
+          8
+        ],
+        [
+          57,
+          14,
+          544
+        ]
+      ],
+      "predicted_counts": {
+        "Work": 562,
+        "Job and career": 113,
+        "Personal": 18
+      }
+    },
+    "frozen": {
+      "rows": 693,
+      "accuracy": 0.030303030303030304,
+      "macro_f1": 0.01954397394136808,
+      "balanced_accuracy": 0.3181818181818182,
+      "labels": [
+        "Customer support",
+        "Events and invitations",
+        "Finance",
+        "Job and career",
+        "Personal",
+        "Travel",
+        "Work"
+      ],
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          8,
+          6,
+          1,
+          0,
+          41,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          21,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          87,
+          70,
+          0,
+          223,
+          4,
+          0
+        ]
+      ],
+      "predicted_counts": {
+        "Events and invitations": 93,
+        "Customer support": 240,
+        "Personal": 285,
+        "Finance": 71,
+        "Travel": 4
+      }
+    },
+    "majority_accuracy": 0.8874458874458875
+  },
+  "security": {
+    "frozen_metrics": {
+      "threshold": 0.938640186397371,
+      "negatives": 663,
+      "positives": 676,
+      "false_positives": 52,
+      "true_positives": 62,
+      "fpr": 0.0784313725490196,
+      "fpr_upper_95": 0.09779737802944906,
+      "recall": 0.09171597633136094,
+      "precision": 0.543859649122807,
+      "ham_fpr": 0.0784313725490196,
+      "spam_fpr": null,
+      "ham_fpr_upper_95": 0.09779737802944906,
+      "brier": 0.2612115781319284,
+      "roc_auc": 0.6550822422733318,
+      "pr_auc": 0.5896746829408042,
+      "confusion": [
+        [
+          611,
+          52
+        ],
+        [
+          614,
+          62
+        ]
+      ]
+    },
+    "component_diagnostics": {
+      "tfidf_lr": {
+        "feature_family": "lexical",
+        "roc_auc": 0.4020678822279936,
+        "average_precision": 0.42841795855831083,
+        "top_class_counts": {
+          "1": 962,
+          "2": 366,
+          "0": 11
+        }
+      },
+      "tfidf_svm": {
+        "feature_family": "lexical",
+        "roc_auc": 0.47553035779628194,
+        "average_precision": 0.4732899603049014,
+        "top_class_counts": {
+          "1": 691,
+          "2": 633,
+          "0": 15
+        }
+      },
+      "e5_lr": {
+        "feature_family": "embedding",
+        "roc_auc": 0.699833551991575,
+        "average_precision": 0.6409189947709781,
+        "top_class_counts": {
+          "2": 144,
+          "1": 890,
+          "0": 305
+        }
+      },
+      "hybrid_lr": {
+        "feature_family": "hybrid",
+        "roc_auc": 0.60184342284934,
+        "average_precision": 0.5682629163764641,
+        "top_class_counts": {
+          "1": 1160,
+          "2": 152,
+          "0": 27
+        }
+      },
+      "xgboost": {
+        "feature_family": "embedding",
+        "roc_auc": 0.6392741438860479,
+        "average_precision": 0.614272024706967,
+        "top_class_counts": {
+          "2": 115,
+          "1": 999,
+          "0": 225
+        }
+      },
+      "catboost": {
+        "feature_family": "embedding",
+        "roc_auc": 0.6325849866573849,
+        "average_precision": 0.6223476181305623,
+        "top_class_counts": {
+          "2": 85,
+          "1": 1062,
+          "0": 192
+        }
+      },
+      "lightgbm": {
+        "feature_family": "embedding",
+        "roc_auc": 0.651081688934108,
+        "average_precision": 0.6245026104046076,
+        "top_class_counts": {
+          "2": 127,
+          "1": 979,
+          "0": 233
+        }
+      },
+      "hybrid_hard_negative": {
+        "feature_family": "hybrid",
+        "roc_auc": 0.5973319232107954,
+        "average_precision": 0.5677576182738324,
+        "top_class_counts": {
+          "2": 278,
+          "1": 1031,
+          "0": 30
+        }
+      }
+    },
+    "lexical": {
+      "rows": 1339,
+      "mean_nonzero_features": 1090.2890216579538,
+      "zero_feature_rows": 0
+    },
+    "note": "Frozen Spanish benchmark; no threshold search, candidate selection, fitting, or deployment. Component metrics are diagnostic; prior benchmark already inspected."
+  },
+  "provenance": {
+    "topic_bundle": "b1a0476f16501a0ef9b1b5a5f5ba09b2ff234826b09012dbdc03eb14909f4d50",
+    "security_bundle": "31b77b0f225563fb1d1f1cceb98b28a6085e865e564114eaf652359b972203e6",
+    "refinement_bundle": "c45156090db48c496afa951cd9c19d423437373667e4a4b9ce5a90120eb609e5",
+    "prepared": "5fa1611c734510de94ac0f4734024f80170337d229f85bb2dafd882a378deacc",
+    "spanish": "ba54d0dbeee95ac856963a419b32597355d38962e7f8874390039f87ea3b4009"
+  },
+  "production_ready": false,
+  "elapsed_seconds": 66.516
+}

@@ -1,36 +1,48 @@
-# Source-only repository notice
+# MailSense
 
-This is a publication export of the verified v0.10 release, not the original acceptance ZIP. The third-party MailGuard implementation is intentionally omitted pending license/redistribution permission. The bridge and worker are retained for authorized local integration. Without the separately supplied vendor tree, full MailGuard tests and scans cannot pass; scanner failure is reported as incomplete. Do not scan live attachments. The original working installation is unchanged. No dataset, weights, model bundles, private data, credentials, or historical logs are included. No project-wide open-source license is asserted; the owner must decide licensing after reviewing ownership and dependencies.
+**CPU-first, privacy-oriented English email intelligence — research prototype, v0.14 source snapshot.**
 
-The original acceptance and research commands below assume the local full installation and locally acquired assets. See docs/RESEARCH_V010.md and docs/ROADMAP_V011.md.
+MailSense is a local Python application and reproducible research framework for read-only Gmail retrieval, encrypted local email storage, topic classification, importance and action detection, and advisory phishing/spam analysis. English is the active scope; multilingual research is retained as historical evidence. No automatic mailbox writes, live attachment execution or URL visits are authorized by the research pipeline.
 
-# MailSense v0.10 — supervised research and false-positive optimization
+## Status
 
-Read-only Gmail. This is a research release, not a validated production classifier. The inherited v0.9 Gmail/Outlook adapters, encrypted vault, dashboard, topic/importance/security logic and legacy CLI are retained. The new supervised pipeline is separate and does not change email provider labels, stored categories or security verdicts. Outlook testing remains deferred. Do not scan live attachments until stronger isolation exists. MailGuard license/permission remains unresolved; do not redistribute publicly.
+- Latest source: v0.14 (development-tested; full Windows research acceptance pending).
+- Latest verified Windows research run: v0.13, 240 regression tests passed. Its new English security training was skipped due to insufficient class support.
+- Source-only export: 253 tests passed, 3 vendor-only tests skipped (256 total including a new fail-closed test), 13.976 seconds in the export development environment. This is **not** the full local v0.14 acceptance suite.
+- Research evidence does **not** establish dependable real-world phishing detection, sixteen-topic accuracy, or production readiness.
 
-## New research code
-- `research_v10.py`: trains word+character TF-IDF logistic regression and linear SVM, E5 logistic regression, hybrid lexical+semantic logistic regression, XGBoost, CatBoost and LightGBM on E5, a training-only hard-negative reweighting variant when the inner grouped split supports it, and a logistic stacking meta-model. Three classes (ham=0, phish=1, spam=2). SVM softmax decision scores are not probabilities; sigmoid and isotonic calibrators fit phishing-vs-rest on a separate calibration split. Compare all candidates; choose model/calibrator using policy only, never test metrics.
-- Group normalized full-text templates and approximate shingle matches before splitting, with bounded candidate comparisons and optional explicit source column. The aggregate dataset may lack reliable source IDs. Default is template-grouped, NOT source-disjoint. `--source-column COLUMN` requires a real provenance column and sufficient class coverage across six grouped folds; aborts instead of using a random row split. Grouping is approximate, and related templates can remain across groups. The loader inherits normalized-prefix deduplication and truncation to 10,000 characters from v0.9; conflicting duplicates are excluded.
-- Six grouped folds: two train folds, one stack fold, one calibration fold, one policy fold, one test fold (roughly 33/17/17/17/17). Hard-negative selection uses an inner group split in train only; feature vocabulary is fit on the outer training partition. Upweight difficult ham/spam examples in the inner validation subset only. No test-driven model selection.
-- Strict policy selection targets total FPR <= 0.005 and ham FPR <= 0.0025 using one-sided 95% row-level binomial upper bounds; no nonzero eligible threshold means abstain from flags (threshold >1). Separate empirical policy operating points are descriptive only. Row-level bounds assume independence; residual template/source correlations, label errors, sampling and distribution shift can invalidate the nominal coverage. The selected candidate's held-out gate checks both bounds and >=95% recall. Passing this does NOT authorize deployment. ROC-AUC, average precision, Brier, binary and three-class confusion matrices, class-wise precision/recall/F1 and policy/test metrics reported. Balanced class sampling changes prevalence and calibration; not an estimate of real-inbox alert precision. The corpus may overlap with v0.9 training/test examples, so cross-version comparisons are not paired independent improvements.
-- Embeddings cached in bounded batches with per-batch SHA-256 and atomic replacement. Resume with the same output path, arguments, source, model, device and code. A changed input/code fingerprint creates a new cache. Classical fit restarts after interruption; no optimizer/model-level resume. Models and vectorizers saved in a trusted-local-only joblib bundle with integrity hash. Joblib can execute code when loaded: never load downloaded/untrusted artifacts. A hash is not a signature. No private mail data is used in public training.
-- `external_v10.py`: frozen evaluation on separately sourced, user-supplied CSV with text,label (0/1/2). Same dataset hash rejected; sampled normalized-prefix duplicates excluded. Does not prove no cross-corpus near duplicates. No external corpus included or acquired in this release.
-- `topic_research_v10.py`: separate supervised topic and importance studies, requiring independently annotated CSV with text,label,group. Uses lexical, embedding and hybrid logistic classifiers, group splits, calibration and per-category thresholds. Topic labels exactly match models_v09.INTENTS; importance labels High, Important, Normal, Low / informational. At least 12 distinct examples per class and sufficient groups are only initial prerequisites; meaningful precision bounds require much more. No topical dataset or importance annotations bundled; no accuracy claim. Does not change app decisions.
-- `shadow_v10.py`: aggregate local Gmail security replay comparing existing tiers, context-only replay, new model top classes and crossings of the research threshold. Does not modify the vault's message decisions or access Gmail, prints no message text. It is not a security verdict or an accuracy measurement. Model-only warnings from v0.9 are not applied by this research script.
+## Repository guide
 
-## Windows execution
-Close MailSense. Extract the release to a fresh directory; reuse the v0.5 virtual environment and v0.9 assets. Copy the v0.9 private_data/mail.vault into the new private_data folder while both apps are closed; never publish it. No model or corpus download is required. Set HF_HUB_OFFLINE=1 and TRANSFORMERS_OFFLINE=1 for all inference/training. Install only lightgbm>=4,<5 if not already present, then pip check and `python -m unittest discover -v`.
+| Location | Purpose |
+|---|---|
+| `app.py`, `providers.py`, `vault.py` | Local application, read-only provider access, encrypted storage |
+| `classifier.py`, `decision_pipeline.py`, `context_nlp.py` | Baseline classification and contextual evidence |
+| `research_v10.py`, `research_v011b.py` through `research_v014.py` | Supervised and cross-domain research |
+| `context_v013.py`, `context_v014.py`, `predict_v013.py`, `predict_v014.py` | English contextual and advisory prediction |
+| `cpu_v011.py` through `cpu_v014.py` | CPU resource management |
+| `RUN_V014.ps1` | Historical local research runner requiring existing local research assets and optional vendor source |
+| `run_public_tests.py` | Source-only offline regression suite |
+| `findings/` | Aggregate public-corpus experiment reports reconstructed from supplied execution output |
+| `docs/RESEARCH_FINDINGS.md` | Main findings and limitations |
+| `docs/RELEASE_HISTORY.md` | Development milestones and acceptance distinctions |
+| `docs/ROADMAP.md` | Prioritized future work and acceptance gates |
+| `docs/REPRODUCIBILITY.md` | Dataset provenance, execution and privacy boundaries |
+| `docs/LOCAL_V014_WORKFLOW.md` | Original v0.14 local-release instructions (not a standalone public runner) |
 
-Run (substitute absolute paths; the ChatGPT release instructions supply them):
+## Offline source tests
+
+Use a separate Python 3.12 virtual environment (the existing Windows CPU-only Python environment can also be reused if compatible). The original local research scripts expect locally acquired models and datasets; they do not download or include private Gmail records in this repository. Install the CPU-only variant of PyTorch appropriate for your platform and the listed project dependencies. See the reproducibility guide for details. From the repository directory:
+
+```powershell
+$env:CUDA_VISIBLE_DEVICES='-1'
+$env:OMP_NUM_THREADS='2'
+$env:MKL_NUM_THREADS='2'
+$env:OPENBLAS_NUM_THREADS='2'
+python run_public_tests.py
 ```
-python research_v10.py --csv <v09>/model_assets/dataset/df.csv --embedding-dir <v09>/model_assets/embedding --output <v10>/research_runs/phishing_30k --per-class 10000 --device cpu
-```
-Use the same output directory to resume embedding extraction. If CUDA is verified by torch.cuda.is_available(), `--device cuda` accelerates extraction, not boosting or classical training. CPU is the initial compatibility path. Runtime depends strongly on sequence length, device, RAM and corpus size; no timing guarantee. The report and model bundle are local. Share report.json only, not the dataset, caches, model bundle, credentials, private vault or raw mail. Report contains aggregate public-corpus results and hashes.
 
-Optional after the report has been reviewed:
-```
-python shadow_v10.py --run <run_dir> --embedding-dir <v09>/model_assets/embedding --device cpu
-python external_v10.py --csv <separate labelled corpus.csv> --run <run_dir> --embedding-dir <v09>/model_assets/embedding --output <external_run>
-python topic_research_v10.py --csv <labelled topics.csv> --task topic --embedding-dir <v09>/model_assets/embedding --output <topic_run>
-```
-The pretrained assets and public dataset are not included. Reuse their existing manifests. No full transformer fine-tuning, trained importance model, external reputation or production deployment included. The real Gmail classification coverage remains as in v0.9 until a validated policy is integrated. Feature explainability/SHAP is not implemented. New local neural execution, public-corpus research and Windows script execution remain unverified here. The original full v0.10 release passed 157 tests; the Windows run also passed 157 tests and completed the 29,996-record experiment. See docs/RESEARCH_V010.md. The source-only export has not rerun the full suite.
+The test runner explicitly skips only the three MailGuard-vendor-dependent tests when the optional source is absent. It adds a test that scanning fails closed in that configuration. It does not suppress other failures. The regression tests use fixtures; they are not real-mail accuracy measurements.
+
+## Publication boundaries
+
+No trained models, raw public or private email data, personal logs, OAuth credentials, vaults, or virtual environments are included. MailGuard upstream code is deliberately omitted because redistribution permissions are unresolved. The original local release remains intact outside this export. Do not add vendor code or raw email archives to GitHub. No blanket open-source license is asserted; confirm ownership and third-party rights before public release. A private repository is the recommended initial publication destination.

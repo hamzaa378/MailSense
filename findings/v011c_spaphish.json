@@ -1,0 +1,116 @@
+{
+  "source": "SpaPhish v5, DOI 10.17632/hz2d6gz7pc.5, CC BY 4.0",
+  "evaluated": 1339,
+  "screening": {
+    "reference_rows": 365445,
+    "counts": {
+      "input": 1339,
+      "conflicting_template_representatives_removed": 0
+    },
+    "retained": 1339,
+    "classes": {
+      "legitimate": 663,
+      "phishing": 676
+    },
+    "sources": {
+      "spaphish_v5": 1339
+    },
+    "independence_verified": false,
+    "note": "Candidate external Spanish benchmark only. No generic spam class. Source-level independence and near-duplicate overlap not proven; do not train or select thresholds on this benchmark.",
+    "source_doi": "10.17632/hz2d6gz7pc.5",
+    "source_sha256": "656b2245d58da72d640680e5c2a168673a130b38607f2a427c773bbb167e995e",
+    "reference_sha256": "bdaff9ca4deea427cad5808943a35f9ad7ae314cb261067946733ec006bc879d",
+    "screened_sha256": "ba54d0dbeee95ac856963a419b32597355d38962e7f8874390039f87ea3b4009",
+    "audit": {
+      "input": 1395,
+      "retained": 1340,
+      "duplicate_rows_removed": 55,
+      "conflicting_rows_quarantined": 0,
+      "groups": 1143,
+      "by_origin": {
+        "human_annotated": 1340
+      },
+      "by_source": {
+        "spaphish_v5": 1340
+      },
+      "topics": {},
+      "importance": {
+        "unlabelled": 1340
+      },
+      "security": {
+        "legitimate": 663,
+        "phishing": 677
+      },
+      "language": {
+        "es": 1340
+      },
+      "multi_topic": 0,
+      "missing_topic": 1340,
+      "known_sender": 0,
+      "known_date": 1317
+    },
+    "short_text_excluded_after_audit": 1,
+    "temporal_candidate": {
+      "train": 561,
+      "test": 752,
+      "excluded_crossing_or_missing": 26
+    }
+  },
+  "metrics": {
+    "baseline": {
+      "threshold": 0.938640186397371,
+      "negatives": 663,
+      "positives": 676,
+      "false_positives": 52,
+      "true_positives": 62,
+      "fpr": 0.0784313725490196,
+      "fpr_upper_95": 0.09779737802944906,
+      "recall": 0.09171597633136094,
+      "precision": 0.543859649122807,
+      "ham_fpr": 0.0784313725490196,
+      "spam_fpr": null,
+      "ham_fpr_upper_95": 0.09779737802944906,
+      "brier": 0.2612115781319284,
+      "roc_auc": 0.6550822422733318,
+      "pr_auc": 0.5896746829408042,
+      "confusion": [
+        [
+          611,
+          52
+        ],
+        [
+          614,
+          62
+        ]
+      ]
+    },
+    "refinement": {
+      "threshold": 0.938640186397371,
+      "negatives": 663,
+      "positives": 676,
+      "false_positives": 52,
+      "true_positives": 62,
+      "fpr": 0.0784313725490196,
+      "fpr_upper_95": 0.09779737802944906,
+      "recall": 0.09171597633136094,
+      "precision": 0.543859649122807,
+      "ham_fpr": 0.0784313725490196,
+      "spam_fpr": null,
+      "ham_fpr_upper_95": 0.09779737802944906,
+      "brier": 0.2612115781319284,
+      "roc_auc": 0.6550822422733318,
+      "pr_auc": 0.5896746829408042,
+      "confusion": [
+        [
+          611,
+          52
+        ],
+        [
+          614,
+          62
+        ]
+      ]
+    }
+  },
+  "note": "Frozen external candidate evaluation; exact overlap screened, near-duplicate independence not proven. No spam class, no tuning, no deployment approval."
+}
